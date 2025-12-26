@@ -1,0 +1,11 @@
+[project]
+name = "advent-of-code"
+version = "0.1.0"
+description = "Coding exercises from the (Advent of Code)[https://adventofcode.com]"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jax>=0.8.2",
+    "marimo>=0.18.4",
+    "numpy>=2.4.0",
+]
