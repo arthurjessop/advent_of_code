@@ -8,4 +8,5 @@ dependencies = [
     "jax>=0.8.2",
     "marimo>=0.18.4",
     "numpy>=2.4.0",
+    "pyzmq>=27.1.0",
 ]
