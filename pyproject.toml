@@ -3,10 +3,10 @@ name = "advent-of-code"
 version = "0.1.0"
 description = "Coding exercises from the (Advent of Code)[https://adventofcode.com]"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 dependencies = [
-    "jax>=0.8.2",
-    "marimo>=0.18.4",
-    "numpy>=2.4.0",
-    "pyzmq>=27.1.0",
+    "jax>=0.12.1",
+    "marimo>=0.26.0",
+    "numpy>=2.5.5",
+    "pyzmq>=27.3.0",
 ]
