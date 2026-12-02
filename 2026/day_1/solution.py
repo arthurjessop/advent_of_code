@@ -1,6 +1,6 @@
 """AoC 2026 Day 1"""
 
-with open("2026/day_1/input.txt") as f:
+with open("2026/day_1/input") as f:
     ids = [int(l) for l in f.read().splitlines()]  # list of string IDs
 
 
